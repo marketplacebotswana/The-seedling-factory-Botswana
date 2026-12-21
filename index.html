@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Seedling Factory Botswana | Quality Seedlings & Nursery Supply</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Custom Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            nursery: {
+              950: '#071710',
+              900: '#0F2E20',
+              800: '#194732',
+            },
+            leaf: {
+              400: '#4ADE80',
+              500: '#22C55E',
+              600: '#16A34A',
+            },
+            soil: {
+              400: '#D97706',
+              500: '#B45309',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans bg-stone-50 text-stone-800 antialiased selection:bg-emerald-200 selection:text-nursery-900">
+
+  <!-- Concept Preview Banner -->
+  <div class="bg-nursery-950 text-stone-300 text-xs py-2 px-4 text-center border-b border-emerald-950">
+    <span>🌱 <strong>Concept Preview:</strong> Tailored 1-page website mockup for <strong>The Seedling Factory Botswana</strong> &bull; Email (seedlingfactory@gmail.com) connected. Add a WhatsApp number anytime!</span>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-2.5 group">
+          <div class="w-10 h-10 rounded-xl bg-nursery-900 text-leaf-400 flex items-center justify-center font-extrabold text-lg shadow-sm group-hover:bg-nursery-800 transition-colors">
+            SF
+          </div>
+          <div class="flex flex-col leading-tight">
+            <span class="text-base sm:text-lg font-extrabold tracking-tight text-nursery-900">The Seedling Factory</span>
+            <span class="text-[11px] font-semibold text-stone-500 uppercase tracking-wider">Botswana Nursery</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-stone-600">
+          <a href="#catalog" class="hover:text-nursery-900 transition-colors">Seedlings</a>
+          <a href="#buyers" class="hover:text-nursery-900 transition-colors">Who We Supply</a>
+          <a href="#why-us" class="hover:text-nursery-900 transition-colors">Why Us</a>
+          <a href="#contact" class="hover:text-nursery-900 transition-colors">Order / Quote</a>
+        </nav>
+
+        <!-- Action CTA + Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="mailto:seedlingfactory@gmail.com?subject=Seedling%20Order%20%26%20Availability%20Inquiry"
+             class="inline-flex items-center gap-2 bg-leaf-600 hover:bg-leaf-500 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all active:scale-95">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+            <span class="hidden sm:inline">Email for Stock</span>
+            <span class="sm:hidden">Email</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu"
+                  class="md:hidden p-2 rounded-lg text-stone-600 hover:bg-stone-100 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-stone-100 space-y-1">
+        <a href="#catalog" class="block px-3 py-2.5 rounded-lg text-base font-medium text-stone-700 hover:bg-stone-100">Seedlings</a>
+        <a href="#buyers" class="block px-3 py-2.5 rounded-lg text-base font-medium text-stone-700 hover:bg-stone-100">Who We Supply</a>
+        <a href="#why-us" class="block px-3 py-2.5 rounded-lg text-base font-medium text-stone-700 hover:bg-stone-100">Why Us</a>
+        <a href="#contact" class="block px-3 py-2.5 rounded-lg text-base font-medium text-stone-700 hover:bg-stone-100">Order / Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-nursery-900 text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-10 pointer-events-none"
+         style="background-image: radial-gradient(#4ADE80 1px, transparent 1px); background-size: 32px 32px;"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-leaf-500/20 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-soil-400/20 blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 lg:py-28">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 backdrop-blur-sm px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-emerald-100">
+            <span class="w-2 h-2 rounded-full bg-leaf-400"></span>
+            <span>Commercial &amp; Home Nursery Supply &bull; Botswana</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+            Strong, Healthy Seedlings for <span class="text-leaf-400">Thriving Harvests.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-stone-200 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            The Seedling Factory Botswana supplies hardened, vigorous vegetable, herb, orchard, and landscaping seedlings ready for transplanting—supporting commercial farms, projects, and backyard growers.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#contact"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-leaf-500 hover:bg-leaf-400 text-nursery-950 font-extrabold px-7 py-3.5 rounded-xl shadow-lg transition-all active:scale-95">
+              Request Bulk / Tray Quote
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              </svg>
+            </a>
+            <a href="#catalog"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-7 py-3.5 rounded-xl transition-all active:scale-95">
+              Browse Seedling Lines
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Nursery Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-leaf-400 font-bold">Direct Orders</p>
+                <p class="text-lg sm:text-xl font-extrabold text-white mt-0.5 break-all">seedlingfactory@gmail.com</p>
+              </div>
+              <div class="w-11 h-11 rounded-xl bg-leaf-400/20 text-leaf-400 flex items-center justify-center shrink-0">
+                <span class="text-xl" aria-hidden="true">🌿</span>
+              </div>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-stone-100">
+              <li class="flex items-start gap-3">
+                <span class="text-leaf-400 font-bold mt-0.5">✓</span>
+                <span><strong>Tray &amp; Contract Orders:</strong> Advance bookings for seasonal planting cycles.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-leaf-400 font-bold mt-0.5">✓</span>
+                <span><strong>Hardened Root Systems:</strong> Acclimated for Botswana's sun and transplant conditions.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-leaf-400 font-bold mt-0.5">✓</span>
+                <span><strong>Reliable Dispatch:</strong> Collection guidance and delivery coordination on request.</span>
+              </li>
+            </ul>
+
+            <a href="#contact" class="block w-full text-center bg-white text-nursery-900 hover:bg-stone-100 font-bold text-sm py-3 rounded-xl transition-colors">
+              Check Current Availability
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seedling Catalog Section -->
+  <section id="catalog" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-leaf-600">Nursery Catalog</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-nursery-900 tracking-tight">Seedling Categories</h2>
+          <p class="mt-3 text-stone-600 text-base">
+            Placeholder crop categories — swap in your exact cultivars, tray counts, and seasonal pricing anytime.
+          </p>
+        </div>
+        <a href="mailto:seedlingfactory@gmail.com?subject=Current%20Seedling%20Price%20List"
+           class="text-sm font-bold text-nursery-900 hover:text-leaf-600 transition-colors shrink-0">
+          Request price list &rarr;
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Category 1 -->
+        <div class="bg-stone-50 border border-stone-200 rounded-2xl p-6 hover:shadow-md transition-all flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-nursery-900 text-leaf-400 flex items-center justify-center text-xl mb-5">🍅</div>
+          <h3 class="text-lg font-bold text-nursery-900">Vegetable Plugs</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed flex-grow">
+            Tomato, cabbage, spinach/Swiss chard, onion, pepper, and beetroot trays grown for uniform stand establishment.
+          </p>
+          <a href="#contact" class="mt-4 text-sm font-bold text-leaf-600 hover:text-nursery-900">Inquire about trays &rarr;</a>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="bg-stone-50 border border-stone-200 rounded-2xl p-6 hover:shadow-md transition-all flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-nursery-900 text-leaf-400 flex items-center justify-center text-xl mb-5">🌱</div>
+          <h3 class="text-lg font-bold text-nursery-900">Culinary Herbs</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed flex-grow">
+            Coriander, basil, rosemary, mint, and thyme seedlings suited for tunnels, market gardens, and patio planters.
+          </p>
+          <a href="#contact" class="mt-4 text-sm font-bold text-leaf-600 hover:text-nursery-900">Inquire about trays &rarr;</a>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="bg-stone-50 border border-stone-200 rounded-2xl p-6 hover:shadow-md transition-all flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-nursery-900 text-leaf-400 flex items-center justify-center text-xl mb-5">🌳</div>
+          <h3 class="text-lg font-bold text-nursery-900">Fruit &amp; Shade Trees</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed flex-grow">
+            Young orchard saplings and hardy ornamental trees for homesteads, estates, and greening initiatives.
+          </p>
+          <a href="#contact" class="mt-4 text-sm font-bold text-leaf-600 hover:text-nursery-900">Inquire about stock &rarr;</a>
+        </div>
+
+        <!-- Category 4 -->
+        <div class="bg-stone-50 border border-stone-200 rounded-2xl p-6 hover:shadow-md transition-all flex flex-col">
+          <div class="w-12 h-12 rounded-xl bg-nursery-900 text-leaf-400 flex items-center justify-center text-xl mb-5">🌾</div>
+          <h3 class="text-lg font-bold text-nursery-900">Custom Contract Propagation</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed flex-grow">
+            Pre-booked sowing schedules so your seedlings are ready on the exact week your land or greenhouse is prepared.
+          </p>
+          <a href="#contact" class="mt-4 text-sm font-bold text-leaf-600 hover:text-nursery-900">Book propagation &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who We Supply -->
+  <section id="buyers" class="py-16 md:py-24 bg-stone-100 border-y border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-soil-500">Who We Supply</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-nursery-900 tracking-tight">Built for Every Scale of Growing</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nursery-900">Commercial Farmers</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed">
+            Consistent tray volumes, uniform maturity, and advance booking to protect your planting calendar.
+          </p>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nursery-900">Projects &amp; Institutions</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed">
+            Clear quotations and reliable fulfillment for schools, cooperatives, landscaping contractors, and NGOs.
+          </p>
+        </div>
+        <div class="bg-white rounded-2xl p-7 border border-stone-200 shadow-sm">
+          <h3 class="text-lg font-bold text-nursery-900">Home &amp; Backyard Growers</h3>
+          <p class="mt-2 text-sm text-stone-600 leading-relaxed">
+            Starter packs and practical planting advice to help you grow fresh food at home with confidence.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section id="why-us" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-stone-50 p-8 rounded-2xl border border-stone-200 text-center">
+          <div class="text-3xl mb-3">🌱</div>
+          <h3 class="text-lg font-bold text-nursery-900">Healthy Root Development</h3>
+          <p class="mt-2 text-sm text-stone-600">Strong plugs that establish quickly after transplanting with less shock.</p>
+        </div>
+        <div class="bg-stone-50 p-8 rounded-2xl border border-stone-200 text-center">
+          <div class="text-3xl mb-3">📋</div>
+          <h3 class="text-lg font-bold text-nursery-900">Advance Booking</h3>
+          <p class="mt-2 text-sm text-stone-600">Reserve trays ahead of peak seasons so your preferred varieties are guaranteed.</p>
+        </div>
+        <div class="bg-stone-50 p-8 rounded-2xl border border-stone-200 text-center">
+          <div class="text-3xl mb-3">🤝</div>
+          <h3 class="text-lg font-bold text-nursery-900">Direct Email Support</h3>
+          <p class="mt-2 text-sm text-stone-600">Send stock lists, specs, and purchase orders straight to seedlingfactory@gmail.com.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Order / Quote Form -->
+  <section id="contact" class="py-16 md:py-24 bg-nursery-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-leaf-400">Order &amp; Availability</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Request Seedlings or a Quote</h2>
+          <p class="mt-4 text-stone-200 leading-relaxed">
+            Share the varieties, tray quantities, and target planting date. Submitting prepares a pre-filled email to <strong>seedlingfactory@gmail.com</strong> and lets you copy the summary in one click.
+          </p>
+
+          <div class="mt-8 space-y-4 text-sm text-stone-200">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-leaf-400">✉️</div>
+              <a href="mailto:seedlingfactory@gmail.com" class="hover:text-leaf-400 transition-colors">seedlingfactory@gmail.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-leaf-400">📍</div>
+              <span>Botswana (Collection &amp; Delivery by Arrangement)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="bg-white text-stone-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+            <form id="quote-form" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="name" class="block text-sm font-semibold text-nursery-900 mb-1.5">Full Name / Farm *</label>
+                  <input type="text" id="name" required placeholder="e.g., Mpho Kgosi"
+                         class="w-full px-4 py-2.5 rounded-xl border border-stone-300 focus:border-nursery-900 focus:ring-2 focus:ring-nursery-900/10 outline-none text-sm" />
+                </div>
+                <div>
+                  <label for="reply-contact" class="block text-sm font-semibold text-nursery-900 mb-1.5">Your Email or Phone *</label>
+                  <input type="text" id="reply-contact" required placeholder="name@example.com / +267 7X XXX XXX"
+                         class="w-full px-4 py-2.5 rounded-xl border border-stone-300 focus:border-nursery-900 focus:ring-2 focus:ring-nursery-900/10 outline-none text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="category" class="block text-sm font-semibold text-nursery-900 mb-1.5">Seedling Category *</label>
+                  <select id="category" required
+                          class="w-full px-4 py-2.5 rounded-xl border border-stone-300 bg-white focus:border-nursery-900 focus:ring-2 focus:ring-nursery-900/10 outline-none text-sm">
+                    <option value="">Select a category...</option>
+                    <option value="Vegetable Plugs">Vegetable Plugs</option>
+                    <option value="Culinary Herbs">Culinary Herbs</option>
+                    <option value="Fruit & Shade Trees">Fruit &amp; Shade Trees</option>
+                    <option value="Custom Contract Propagation">Custom Contract Propagation</option>
+                    <option value="Full Price List Inquiry">Full Price List Inquiry</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="trays" class="block text-sm font-semibold text-nursery-900 mb-1.5">Estimated Trays / Units *</label>
+                  <input type="text" id="trays" required placeholder="e.g., 25 trays or 100 units"
+                         class="w-full px-4 py-2.5 rounded-xl border border-stone-300 focus:border-nursery-900 focus:ring-2 focus:ring-nursery-900/10 outline-none text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="planting-date" class="block text-sm font-semibold text-nursery-900 mb-1.5">Target Planting / Delivery Date</label>
+                <input type="date" id="planting-date"
+                       class="w-full px-4 py-2.5 rounded-xl border border-stone-300 focus:border-nursery-900 focus:ring-2 focus:ring-nursery-900/10 outline-none text-sm" />
+              </div>
+
+              <div>
+                <label for="notes" class="block text-sm font-semibold text-nursery-900 mb-1.5">Varieties &amp; Notes</label>
+                <textarea id="notes" rows="3" placeholder="List preferred cultivars, location, or delivery requirements..."
+                          class="w-full px-4 py-2.5 rounded-xl border border-stone-300 focus:border-nursery-900 focus:ring-2 focus:ring-nursery-900/10 outline-none text-sm"></textarea>
+              </div>
+
+              <button type="submit"
+                      class="w-full bg-nursery-900 hover:bg-nursery-800 text-leaf-400 font-bold py-3.5 px-6 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+                Prepare Email Inquiry
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                </svg>
+              </button>
+            </form>
+
+            <!-- Confirmation State -->
+            <div id="confirmation-box" class="hidden text-center py-6 space-y-5">
+              <div class="w-14 h-14 mx-auto rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-2xl font-extrabold text-nursery-900">Inquiry Ready!</h3>
+                <p id="confirmation-summary" class="mt-2 text-sm text-stone-600 max-w-md mx-auto"></p>
+              </div>
+              <pre id="inquiry-preview" class="text-left text-xs bg-stone-100 border border-stone-200 rounded-xl p-4 whitespace-pre-wrap text-stone-700 max-w-lg mx-auto"></pre>
+              <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+                <a id="email-send-btn" href="#"
+                   class="inline-flex items-center justify-center gap-2 bg-leaf-600 hover:bg-leaf-500 text-white font-semibold px-6 py-3 rounded-xl shadow transition">
+                  Open in Email Client
+                </a>
+                <button id="copy-inquiry-btn" type="button"
+                        class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-stone-300 text-stone-700 font-semibold hover:bg-stone-50 transition">
+                  Copy Summary
+                </button>
+                <button id="reset-form-btn" type="button"
+                        class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-stone-300 text-stone-700 font-semibold hover:bg-stone-50 transition">
+                  New Inquiry
+                </button>
+              </div>
+              <p id="copy-status" class="text-xs font-semibold text-emerald-700 hidden">Copied to clipboard.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-nursery-950 text-stone-400 py-10 border-t border-emerald-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
+      <div class="text-center md:text-left">
+        <span class="font-bold text-white">The Seedling Factory Botswana</span>
+        <p class="text-xs text-stone-500 mt-1">seedlingfactory@gmail.com</p>
+      </div>
+      <div class="text-xs text-stone-500 text-center md:text-right">
+        &copy; <span id="current-year"></span> The Seedling Factory Botswana. Concept preview mockup.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Inquiry Form -> Pre-filled mailto + Copyable Summary
+    const quoteForm = document.getElementById('quote-form');
+    const confirmationBox = document.getElementById('confirmation-box');
+    const confirmationSummary = document.getElementById('confirmation-summary');
+    const inquiryPreview = document.getElementById('inquiry-preview');
+    const emailSendBtn = document.getElementById('email-send-btn');
+    const copyInquiryBtn = document.getElementById('copy-inquiry-btn');
+    const copyStatus = document.getElementById('copy-status');
+    const resetFormBtn = document.getElementById('reset-form-btn');
+
+    const BUSINESS_EMAIL = 'seedlingfactory@gmail.com';
+    let latestBody = '';
+
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      try {
+        const name = document.getElementById('name').value.trim();
+        const replyContact = document.getElementById('reply-contact').value.trim();
+        const category = document.getElementById('category').value;
+        const trays = document.getElementById('trays').value.trim();
+        const plantingDate = document.getElementById('planting-date').value || 'Flexible';
+        const notes = document.getElementById('notes').value.trim() || 'No extra notes.';
+
+        const subject = `Seedling Inquiry: ${category} (${trays})`;
+        latestBody = [
+          `Dumela The Seedling Factory Botswana,`,
+          ``,
+          `I would like to inquire about availability / pricing:`,
+          `- Name/Farm: ${name}`,
+          `- Contact: ${replyContact}`,
+          `- Category: ${category}`,
+          `- Estimated Trays/Units: ${trays}`,
+          `- Target Date: ${plantingDate}`,
+          `- Notes: ${notes}`
+        ].join('\n');
+
+        confirmationSummary.textContent = `Thanks, ${name}. Your ${category} inquiry (${trays}) is ready to send to ${BUSINESS_EMAIL}.`;
+        inquiryPreview.textContent = `To: ${BUSINESS_EMAIL}\nSubject: ${subject}\n\n${latestBody}`;
+        emailSendBtn.href = `mailto:${BUSINESS_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(latestBody)}`;
+
+        copyStatus.classList.add('hidden');
+        quoteForm.classList.add('hidden');
+        confirmationBox.classList.remove('hidden');
+      } catch (err) {
+        confirmationSummary.textContent = `Please email ${BUSINESS_EMAIL} directly with your order details.`;
+        quoteForm.classList.add('hidden');
+        confirmationBox.classList.remove('hidden');
+      }
+    });
+
+    copyInquiryBtn.addEventListener('click', () => {
+      try {
+        const temp = document.createElement('textarea');
+        temp.value = inquiryPreview.textContent;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+        copyStatus.classList.remove('hidden');
+      } catch (e) {
+        copyStatus.textContent = 'Select and copy the summary above.';
+        copyStatus.classList.remove('hidden');
+      }
+    });
+
+    resetFormBtn.addEventListener('click', () => {
+      quoteForm.reset();
+      confirmationBox.classList.add('hidden');
+      quoteForm.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
